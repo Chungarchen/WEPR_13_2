@@ -1,0 +1,7 @@
+com\mycompany\web132\JakartaRestConfiguration.class
+murach\data\DBUtil.class
+murach\business\User.class
+murach\admin\UsersServlet.class
+murach\data\UserDB.class
+murach\data\ConnectionPool.class
+com\mycompany\web132\resources\JakartaEE10Resource.class
